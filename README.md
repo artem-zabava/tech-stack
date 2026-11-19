@@ -21,6 +21,7 @@
 | 3 | [Судоку 4×4](./lab03) | ✅ Виконано |
 | 4 | [Морський бій](./lab04) | ✅ Виконано |
 | 5 | [Облік витрат ExpenseTracker](./lab05) | ✅ Виконано |
+| 6 | [Аналіз успішності студентів](./lab06) | ✅ Виконано |
 
 ### Позначення статусів
 
@@ -48,14 +49,23 @@ ruby-labs/
 │   ├── main.rb
 │   ├── player.rb
 │   └── ship.rb
-└── lab05/
-    ├── bin/
-    │   └── expense_tracker.rb
-    ├── data/
-    │   └── expenses.json (створюється під час першого збереження)
-    └── lib/expense_tracker/
+├── lab05/
+│   ├── bin/
+│   │   └── expense_tracker.rb
+│   ├── data/
+│   │   └── expenses.json (створюється під час першого збереження)
+│   └── lib/expense_tracker/
+│       ├── application.rb
+│       ├── expense.rb
+│       └── store.rb
+└── lab06/
+    ├── bin/student_analyzer.rb
+    ├── data/students.csv
+    └── lib/student_analyzer/
         ├── application.rb
-        ├── expense.rb
+        ├── grade.rb
+        ├── report_generator.rb
+        ├── statistics.rb
         └── store.rb
 ```
 
@@ -100,11 +110,18 @@ cd lab04
 ruby main.rb
 ```
 
-П’ята робота запускається з директорії `lab05`:
+Для п’ятої роботи запускається з директорії `lab05`:
 
 ```bash
 cd lab05
 ruby bin/expense_tracker.rb
+```
+
+Шоста робота запускається з директорії `lab06`. Дані зберігаються у `data/students.csv`, а пункт меню 6 формує звіт `report.txt`:
+
+```bash
+cd lab06
+ruby bin/student_analyzer.rb
 ```
 
 
