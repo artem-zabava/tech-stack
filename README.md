@@ -20,6 +20,7 @@
 | 2 | [Розрізання пирога з родзинками](./lab02) | ✅ Виконано |
 | 3 | [Судоку 4×4](./lab03) | ✅ Виконано |
 | 4 | [Морський бій](./lab04) | ✅ Виконано |
+| 5 | [Облік витрат ExpenseTracker](./lab05) | ✅ Виконано |
 
 ### Позначення статусів
 
@@ -40,13 +41,22 @@ ruby-labs/
 │   └── main.rb
 ├── lab03/
 │   └── main.rb
-└── lab04/
-    ├── board.rb
-    ├── errors.rb
-    ├── game.rb
-    ├── main.rb
-    ├── player.rb
-    └── ship.rb
+├── lab04/
+│   ├── board.rb
+│   ├── errors.rb
+│   ├── game.rb
+│   ├── main.rb
+│   ├── player.rb
+│   └── ship.rb
+└── lab05/
+    ├── bin/
+    │   └── expense_tracker.rb
+    ├── data/
+    │   └── expenses.json (створюється під час першого збереження)
+    └── lib/expense_tracker/
+        ├── application.rb
+        ├── expense.rb
+        └── store.rb
 ```
 
 Кожна лабораторна робота повинна знаходитися в окремій директорії (`lab01`, `lab02` тощо).
@@ -90,6 +100,13 @@ cd lab04
 ruby main.rb
 ```
 
+П’ята робота запускається з директорії `lab05`:
+
+```bash
+cd lab05
+ruby bin/expense_tracker.rb
+```
+
 
 
 ## 📝 Правила ведення репозиторію
@@ -101,4 +118,4 @@ ruby main.rb
 
 ---
 
-**Останнє оновлення:** 04.11.2026
+**Останнє оновлення:** 19.11.2026
