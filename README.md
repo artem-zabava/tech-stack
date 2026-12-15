@@ -22,6 +22,7 @@
 | 4 | [Морський бій](./lab04) | ✅ Виконано |
 | 5 | [Облік витрат ExpenseTracker](./lab05) | ✅ Виконано |
 | 6 | [Аналіз успішності студентів](./lab06) | ✅ Виконано |
+| 7 | [Обробка замовлень інтернет-магазину](./lab07) | ✅ Виконано |
 
 ### Позначення статусів
 
@@ -58,15 +59,17 @@ ruby-labs/
 │       ├── application.rb
 │       ├── expense.rb
 │       └── store.rb
-└── lab06/
-    ├── bin/student_analyzer.rb
-    ├── data/students.csv
-    └── lib/student_analyzer/
-        ├── application.rb
-        ├── grade.rb
-        ├── report_generator.rb
-        ├── statistics.rb
-        └── store.rb
+├── lab06/
+│   ├── bin/student_analyzer.rb
+│   ├── data/students.csv
+│   └── lib/student_analyzer/
+│       ├── application.rb
+│       ├── grade.rb
+│       ├── report_generator.rb
+│       ├── statistics.rb
+│       └── store.rb
+└── lab07/
+    └── main.rb
 ```
 
 Кожна лабораторна робота повинна знаходитися в окремій директорії (`lab01`, `lab02` тощо).
@@ -122,6 +125,13 @@ ruby bin/expense_tracker.rb
 ```bash
 cd lab06
 ruby bin/student_analyzer.rb
+```
+
+Сьома робота запускається з директорії `lab07`:
+
+```bash
+cd lab07
+ruby main.rb
 ```
 
 
